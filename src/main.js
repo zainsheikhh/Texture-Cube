@@ -15,7 +15,7 @@ renderer.setSize(window.innerWidth, window.innerHeight);
 document.body.appendChild(renderer.domElement);
 
 const loader = new THREE.TextureLoader();
-const barcaTexture = loader.load('/src/assets/barca.jpg');
+const barcaTexture = loader.load('/barca.jpg'); // ← notice the leading slash
 
 const canvas = document.createElement('canvas');
 canvas.width = 512;
